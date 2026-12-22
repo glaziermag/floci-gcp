@@ -15,6 +15,7 @@ jobs:
       matrix:
         include:
           - {what: published-0.11.0, tag: 0.11.0}
+          - {what: published-0.12.0, tag: 0.12.0}
           - {what: published-0.16.0, tag: 0.16.0}
           - {what: published-nightly, tag: nightly}
           - {what: with-the-change, tag: nightly, run: "51123766835"}
